@@ -1,0 +1,18 @@
+Podejscie A
+Wartość pola jest pobierana dopiero po wysłaniu formularza
+
+Zalety: 
+-prostszy kod
+-mniej renderowań
+-dobre dla prostych formularzy
+
+Podejscie B 
+Wartość jest cały czas synchronizowana ze stanem Reacta
+
+Zalety:
+-React zawsze zna aktualną wartość
+-łatwa walidacja na bieżąco
+-można dynamicznie reagować na wpisywanie użytkownika
+-łatwiej zarządzać formularzem
+
+Reactowe podejście to podejście B
